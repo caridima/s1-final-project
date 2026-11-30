@@ -1,4 +1,6 @@
 public class war {
-    player1cards = 
-    player2cards =
+    for(int i = 0; i != 26; i++){
+        //import math random
+        deck.remove
+    }
 }
