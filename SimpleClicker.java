@@ -21,12 +21,15 @@ public class SimpleClicker extends JPanel implements MouseListener, MouseMotionL
 	public void buttonSelection(){
 		if( (xpress<=300 && xpress>=200) && (ypress<=300 && ypress>=200)){
 			this.buttonPressed=1;
+			System.out.println ("1");
 		}
 		if( (xpress<=300 && xpress>=200) && (ypress<=200 && ypress>=100)){
 			this.buttonPressed=2;
+			System.out.println ("2");
 		}
 		if( (xpress<=300 && xpress>=200) && (ypress<=100 && ypress>=0)){
 			this.buttonPressed=3;
+			System.out.println ("3");
 		}
 	}
      public void mouseClicked (MouseEvent event) {
