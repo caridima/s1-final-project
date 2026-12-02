@@ -70,3 +70,5 @@ public class SimpleClicker extends JPanel implements MouseListener, MouseMotionL
 	public void mouseExited (MouseEvent event) {
 	}
 }
+
+
